@@ -8,7 +8,6 @@ Organized into distinct sections, the repository includes:
 * **Deep Learning Projects**: Exploring cutting-edge neural network architectures and techniques for complex problems in image recognition, natural language processing, audio classification, and beyond.
 * **Data Engineering**: Highlighting ETL processes, web scraping, data transformation, and integration, with a focus on automation and scalability.
 * **Data Analysis**: Featuring exploratory data analysis (EDA) projects and structured SQL projects, providing insights into data-driven decision-making.
-* **Tutorials**: Offering step-by-step guides on essential topics, from mastering Python libraries to advanced concepts like time series data splitting and cloud infrastructure management.
 * **Cloud and DevOps**: Covering cloud infrastructure management, resource scaling, and model deployment using tools like Terraform, AWS, and GCP.
 
 This collection not only demonstrates the application of advanced machine learning and deep learning methods but also emphasizes best practices, reproducibility, and versatility in tackling data science problems.
